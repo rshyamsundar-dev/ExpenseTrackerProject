@@ -187,8 +187,7 @@ inline Expense prompt_expense() {
     return e;
 }
 
-} // namespace et
-
+} 
 int main() {
     std::ios::sync_with_stdio(false);
     std::cin.tie(nullptr);
